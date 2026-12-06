@@ -1,0 +1,1 @@
+Hi! I have built 40+ n8n workflows that save my team ~120 hours a month, plus an LLM triage agent that cut first response time by 38%. Your Forward Deployed Engineer role in EMEA looks like a great fit, and I'd love a short chat about how your 5-day deployments work. Thanks, Sam

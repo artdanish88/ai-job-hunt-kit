@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(./**)",
+      "Edit(./results/**)",
+      "Edit(./drafts/**)",
+      "Bash(python tools/fetch_jobs.py:*)",
+      "Bash(py tools/fetch_jobs.py:*)",
+      "Bash(python3 tools/fetch_jobs.py:*)"
+    ],
+    "deny": [
+      "WebFetch",
+      "Bash(curl:*)",
+      "Edit(./cv.md)",
+      "Edit(./preferences.md)",
+      "Edit(./targets.md)"
+    ]
+  }
+}
