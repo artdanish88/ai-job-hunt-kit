@@ -1,6 +1,6 @@
 # AI Job Hunt Kit (Claude Code)
 
-**by AIVZA**: free resources for the YouTube video "I Built an AI That Finds Jobs for Me".
+**by AIVZA**: free resources for the YouTube video ["I Built an AI Job Search Agent with Claude Code"](https://www.youtube.com/watch?v=EWI2dZCQBnQ).
 
 Turn your CV and job preferences into a researched shortlist you can review. You type `/jobhunt` in Claude Code, and the kit:
 
@@ -68,7 +68,7 @@ drafts/<run-id>/J001-...-outreach.md  short outreach note (max 80 words)
 - Be kind to the job boards: the script makes one request per company per run.
 
 ## Watch the video
-- Video: [I Built an AI That Finds Jobs for Me](https://www.youtube.com/@aivza)
+- Video: [I Built an AI Job Search Agent with Claude Code (Free GitHub Kit)](https://www.youtube.com/watch?v=EWI2dZCQBnQ)
 - Channel: [AIVZA on YouTube](https://www.youtube.com/@aivza)
 
 MIT License. Use it, change it, share it.
